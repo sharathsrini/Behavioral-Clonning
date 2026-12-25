@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Behavioural Cloning: A CNN that learns to steer by watching me drive"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 No lane detection, no path planner: just a camera image in and a steering angle out. I drove laps of a simulator track, recorded what the three front cameras saw and how I steered, and trained a convolutional network to copy me. Then it drove the track by itself.
 
 ### How it works
@@ -44,6 +46,10 @@ python drive.py model.h5          # then start the simulator in autonomous mode
 | [`Behavioral Cloning-Report.pdf`](Behavioral%20Cloning-Report.pdf) | Full write-up |
 
 Built during the Udacity Self-Driving Car Engineer Nanodegree; the simulator is Udacity's.
+
+### Credits
+
+A project of Udacity's Self-Driving Car Engineer Nanodegree. The simulator and `drive.py` are Udacity's. The network follows NVIDIA's *End to End Learning for Self-Driving Cars*, 2016. For how convolution shapes work, see [the guide by Dumoulin and Visin](https://arxiv.org/abs/1603.07285).
 
 ---
 
